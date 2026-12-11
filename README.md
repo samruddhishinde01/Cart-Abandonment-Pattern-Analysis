@@ -101,15 +101,15 @@ The Power BI dashboard contains three interactive pages.
 
 ### Page 1 – Checkout Funnel Analysis
 
-![Checkout Funnel Analysis](Dashboard_screenshot/page1.png)
+![Checkout Funnel Analysis](Dashboard_screenshots/page1.png)
 
 ### Page 2 – Customer & Product Behaviour
 
-![Customer & Product Behaviour](Dashboard_screenshot/page2.png)
+![Customer & Product Behaviour](Dashboard_screenshots/page2.png)
 
 ### Page 3 – Payment & Revenue Analysis
 
-![Payment & Revenue Analysis](Dashboard_screenshot/page3.png)
+![Payment & Revenue Analysis](Dashboard_screenshots/page3.png)
 
 ##  Project Workflow
 
