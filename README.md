@@ -124,5 +124,3 @@ Excel → Python → MySQL → Power BI
 7. Insights and Business Recommendations
 
 
-
-⭐ If you find this project interesting, feel free to explore the repository!
